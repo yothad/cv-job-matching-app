@@ -128,23 +128,6 @@
     "status": "open"
   },
   {
-    "company": "Cato Networks",
-    "title": "Data Scientist",
-    "location": "Tel Aviv District, Israel",
-    "apply_url": "https://www.catonetworks.com/careers/careers-post/4848229101?gh_jid=4848229101",
-    "source_vc": "Lightspeed Israel",
-    "score": 7,
-    "reasoning": "Strong match for a cybersecurity data science role with production ML scope in Tel Aviv, though leaning slightly toward GenAI/LLM stack.",
-    "flags": [
-      "cybersecurity-domain",
-      "llm-heavy"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-10-29"
-  },
-  {
     "company": "Tipalti",
     "title": "Applied AI Scientist",
     "location": "Tel Aviv District, Israel",
@@ -176,23 +159,6 @@
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
     "status": "open"
-  },
-  {
-    "company": "Intuit Israel",
-    "title": "Senior Machine Learning Engineer, Foundational Models and Agentic systems",
-    "location": "Petach Tikva, Israel",
-    "apply_url": "https://jobs.intuit.com/job/petah-tikva/senior-machine-learning-engineer-foundational-models-and-agentic-systems/27595/99338970560",
-    "source_vc": null,
-    "score": 6,
-    "reasoning": "Senior ML engineer role focusing on foundational models and agentic systems at a major established company within the commute radius.",
-    "flags": [
-      "large-established-company",
-      "llm-not-security"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-10-29"
   },
   {
     "company": "PayPal Israel",
@@ -405,23 +371,6 @@
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
     "status": "open"
-  },
-  {
-    "company": "Vega",
-    "title": "AI Engineer",
-    "location": "On -Site, Israel",
-    "apply_url": "https://www.comeet.com/jobs/vega/C9.009/ai-engineer/20.554",
-    "source_vc": "Cyberstarts",
-    "score": 6,
-    "reasoning": "AI engineer role focusing on end-to-end LLM applications and security analytics at a fast-growing cyber startup in Tel Aviv.",
-    "flags": [
-      "llm-not-security",
-      "cyber-domain"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-10-29"
   },
   {
     "company": "Vega",
@@ -1051,7 +1000,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-11-30"
   },
   {
     "company": "Fetcherr",
@@ -1067,7 +1017,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-11-30"
   },
   {
     "company": "Fetcherr",
@@ -1239,38 +1190,6 @@
     "first_seen": "2026-10-26",
     "status": "closed",
     "closed_at": "2026-11-23"
-  },
-  {
-    "company": "TLV Partners Portfolio (Getro)",
-    "title": "Applied AI Researcher",
-    "location": "Tel Aviv District, Israel",
-    "apply_url": "https://il.linkedin.com/jobs/view/applied-ai-researcher-at-airis-labs-4481194703",
-    "source_vc": null,
-    "score": 6,
-    "reasoning": "Applied AI title in Tel Aviv matches candidate interests, but the empty description prevents deeper evaluation.",
-    "flags": [
-      "sparse-description"
-    ],
-    "scored_at": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "status": "closed",
-    "closed_at": "2026-10-29"
-  },
-  {
-    "company": "TLV Partners Portfolio (Getro)",
-    "title": "Senior AI Engineer",
-    "location": "Ramat Gan, Israel",
-    "apply_url": "https://www.comeet.com/jobs/immunai/37.009/senior-ai-engineer/90.F67",
-    "source_vc": null,
-    "score": 7,
-    "reasoning": "Senior AI engineering position in Ramat Gan aligns well with candidate seniority and commute preferences.",
-    "flags": [
-      "sparse-description"
-    ],
-    "scored_at": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "status": "closed",
-    "closed_at": "2026-10-29"
   },
   {
     "company": "Grove Ventures Portfolio (Getro)",
@@ -1796,7 +1715,8 @@
     ],
     "scored_at": "2026-11-26",
     "first_seen": "2026-11-26",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-11-30"
   },
   {
     "company": "Microsoft Israel",
@@ -1809,7 +1729,8 @@
     "flags": [],
     "scored_at": "2026-11-26",
     "first_seen": "2026-11-26",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-11-30"
   },
   {
     "company": "Claroty",
@@ -1884,6 +1805,92 @@
     ],
     "scored_at": "2026-11-26",
     "first_seen": "2026-11-26",
+    "status": "open"
+  },
+  {
+    "company": "Kiva Systems (Amazon Robotics since 2012)",
+    "title": "Data Scientist, Prime Video Sports",
+    "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
+    "apply_url": "https://www.amazon.jobs/en/jobs/10617052/data-scientist-prime-video-sports",
+    "source_vc": "Bain Capital Ventures",
+    "score": 7,
+    "reasoning": "Strong Senior/Founding DS role at Amazon Israel building sports tech from scratch, matching location and production ML requirements.",
+    "flags": [
+      "lead-path-implied"
+    ],
+    "scored_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "status": "open"
+  },
+  {
+    "company": "Ask Ai",
+    "title": "Applied AI Research Lead",
+    "location": "Tel Aviv, Israel",
+    "apply_url": "https://www.comeet.com/jobs/mosaicai/1A.00C/applied-ai-research-lead/D4.479",
+    "source_vc": "State of Mind",
+    "score": 5,
+    "reasoning": "Applied AI Research Lead role involving LLM agents and RAG, but leaning towards pure AI research rather than tabular/anomaly production DS.",
+    "flags": [
+      "llm-not-security"
+    ],
+    "scored_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "status": "open"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "Data Scientist Engineer",
+    "location": "Netanya, Israel",
+    "apply_url": "https://www.comeet.com/jobs/fetcherr/68.006/data-scientist-engineer/4F.57D",
+    "source_vc": null,
+    "score": 8,
+    "reasoning": "Strong Python algorithmic development and mathematical optimization role at Fetcherr in Netanya, perfectly matching candidate's stack and background.",
+    "flags": [],
+    "scored_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "status": "open"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "Data Scientist Engineer",
+    "location": "Tel Aviv, Israel",
+    "apply_url": "https://www.comeet.com/jobs/fetcherr/68.006/data-scientist-engineer/4F.57D-9D.50A",
+    "source_vc": null,
+    "score": 8,
+    "reasoning": "Identical role to job 8 but located in Tel Aviv, offering a great commute option and matching the candidate's exact algorithmic DS profile.",
+    "flags": [],
+    "scored_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "status": "open"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "ML Engineer",
+    "location": "Netanya, Israel",
+    "apply_url": "https://www.comeet.com/jobs/fetcherr/68.006/ml-engineer/8F.576",
+    "source_vc": null,
+    "score": 5,
+    "reasoning": "ML Engineer role focusing heavily on MLOps, monitoring, and pipeline support rather than core data science modeling.",
+    "flags": [
+      "heavy-infra"
+    ],
+    "scored_at": "2026-11-30",
+    "first_seen": "2026-11-30",
+    "status": "open"
+  },
+  {
+    "company": "Fetcherr",
+    "title": "ML Engineer",
+    "location": "Tel Aviv, Israel",
+    "apply_url": "https://www.comeet.com/jobs/fetcherr/68.006/ml-engineer/8F.576-9D.50A",
+    "source_vc": null,
+    "score": 5,
+    "reasoning": "The role involves MLOps and production ML support which leans toward infrastructure rather than pure DS leadership, but it matches the candidate's recent company experience and stack.",
+    "flags": [
+      "mlops-heavy"
+    ],
+    "scored_at": "2026-11-30",
+    "first_seen": "2026-11-30",
     "status": "open"
   }
 ]

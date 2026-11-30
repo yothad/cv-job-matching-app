@@ -1,14 +1,32 @@
 # Job Digest
 
+## 2026-11-30
+
+### **Fetcherr** - [Data Scientist Engineer](https://www.comeet.com/jobs/fetcherr/68.006/data-scientist-engineer/4F.57D)
+**Score:** 8/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-11-30
+**Reasoning:** Strong Python algorithmic development and mathematical optimization role at Fetcherr in Netanya, perfectly matching candidate's stack and background.
+
+### **Fetcherr** - [Data Scientist Engineer](https://www.comeet.com/jobs/fetcherr/68.006/data-scientist-engineer/4F.57D-9D.50A)
+**Score:** 8/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-11-30
+**Reasoning:** Identical role to job 8 but located in Tel Aviv, offering a great commute option and matching the candidate's exact algorithmic DS profile.
+
+### **Kiva Systems (Amazon Robotics since 2012)** - [Data Scientist, Prime Video Sports](https://www.amazon.jobs/en/jobs/10617052/data-scientist-prime-video-sports)
+**Score:** 7/10 | **Location:** Tel Aviv-Yafo, Tel Aviv, ISR | **Applied:** 0 | **First seen:** 2026-11-30
+**Reasoning:** Strong Senior/Founding DS role at Amazon Israel building sports tech from scratch, matching location and production ML requirements. `lead-path-implied`
+
+### **Ask Ai** - [Applied AI Research Lead](https://www.comeet.com/jobs/mosaicai/1A.00C/applied-ai-research-lead/D4.479)
+**Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-11-30
+**Reasoning:** Applied AI Research Lead role involving LLM agents and RAG, but leaning towards pure AI research rather than tabular/anomaly production DS. `llm-not-security`
+
+### **Fetcherr** - [ML Engineer](https://www.comeet.com/jobs/fetcherr/68.006/ml-engineer/8F.576)
+**Score:** 5/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-11-30
+**Reasoning:** ML Engineer role focusing heavily on MLOps, monitoring, and pipeline support rather than core data science modeling. `heavy-infra`
+
+### **Fetcherr** - [ML Engineer](https://www.comeet.com/jobs/fetcherr/68.006/ml-engineer/8F.576-9D.50A)
+**Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-11-30
+**Reasoning:** The role involves MLOps and production ML support which leans toward infrastructure rather than pure DS leadership, but it matches the candidate's recent company experience and stack. `mlops-heavy`
+
 ## 2026-11-26
-
-### **Microsoft Israel** - [Senior Applied Scientist - Microsoft Security](https://apply.careers.microsoft.com/careers/job/1970393557073112)
-**Score:** 9/10 | **Location:** Israel, Multiple Locations, Multiple Locations | **Applied:** 0 | **First seen:** 2026-11-26
-**Reasoning:** Excellent fit for a senior applied scientist leading ML initiatives in cybersecurity at Microsoft with end-to-end production ownership.
-
-### **Microsoft Israel** - [Principal Applied Scientist - CTO Office](https://apply.careers.microsoft.com/careers/job/1970393557053117)
-**Score:** 8/10 | **Location:** Israel, Multiple Locations, Multiple Locations, Israel, Tel Aviv, Herzliya | **Applied:** 0 | **First seen:** 2026-11-26
-**Reasoning:** Strong senior applied science role at Microsoft Security with deep production ML focus and relevant domain. `llm-not-security`
 
 ### **Terra Security** - [Agentic Intelligence Scientist](https://www.comeet.com/jobs/terrasecurity/1B.006/agentic-intelligence-scientist/8E.57B)
 **Score:** 8/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-11-26
@@ -208,14 +226,6 @@
 **Score:** 7/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Solid senior data scientist role focusing on causal uplift and pricing algorithms at a company the candidate already has familiarity with. `pricing-domain` `senior-ic`
 
-### **Fetcherr** - [Data Scientist - Deep Learning Forecasting](https://www.comeet.com/jobs/fetcherr/68.006/data-scientist---deep-learning-forecasting/DB.D6C)
-**Score:** 7/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
-**Reasoning:** Deep learning and econometric forecasting role closely matching candidate's time-series and production modeling experience. `forecasting` `production-ml`
-
-### **Fetcherr** - [Data Scientist - Deep Learning Forecasting](https://www.comeet.com/jobs/fetcherr/68.006/data-scientist---deep-learning-forecasting/DB.D6C-9D.50A)
-**Score:** 7/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-10-20
-**Reasoning:** Identical role to job 8 but located in Tel Aviv, matching the candidate's acceptable commute radius perfectly. `forecasting` `tel-aviv`
-
 ### **Fetcherr** - [MLOps Team Lead](https://www.comeet.com/jobs/fetcherr/68.006/mlops-team-lead/B8.E68)
 **Score:** 7/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Hands-on MLOps team lead role focusing on production pipelines and internal ML platforms at Fetcherr. `heavy-infra-engineering`
@@ -328,7 +338,23 @@
 **Score:** 5/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Director-level infrastructure and MLOps management role requiring extensive direct engineering management experience beyond current scope. `management-gap` `director-title`
 
-## Recently closed (41)
+## Recently closed (40)
+
+### **Microsoft Israel** - [~~Senior Applied Scientist - Microsoft Security~~](https://apply.careers.microsoft.com/careers/job/1970393557073112) (closed 2026-11-30)
+**Score:** 9/10 | **Location:** Israel, Multiple Locations, Multiple Locations
+**Reasoning:** Excellent fit for a senior applied scientist leading ML initiatives in cybersecurity at Microsoft with end-to-end production ownership.
+
+### **Microsoft Israel** - [~~Principal Applied Scientist - CTO Office~~](https://apply.careers.microsoft.com/careers/job/1970393557053117) (closed 2026-11-30)
+**Score:** 8/10 | **Location:** Israel, Multiple Locations, Multiple Locations, Israel, Tel Aviv, Herzliya
+**Reasoning:** Strong senior applied science role at Microsoft Security with deep production ML focus and relevant domain. `llm-not-security`
+
+### **Fetcherr** - [~~Data Scientist - Deep Learning Forecasting~~](https://www.comeet.com/jobs/fetcherr/68.006/data-scientist---deep-learning-forecasting/DB.D6C) (closed 2026-11-30)
+**Score:** 7/10 | **Location:** Netanya, Israel
+**Reasoning:** Deep learning and econometric forecasting role closely matching candidate's time-series and production modeling experience. `forecasting` `production-ml`
+
+### **Fetcherr** - [~~Data Scientist - Deep Learning Forecasting~~](https://www.comeet.com/jobs/fetcherr/68.006/data-scientist---deep-learning-forecasting/DB.D6C-9D.50A) (closed 2026-11-30)
+**Score:** 7/10 | **Location:** Tel Aviv, Israel
+**Reasoning:** Identical role to job 8 but located in Tel Aviv, matching the candidate's acceptable commute radius perfectly. `forecasting` `tel-aviv`
 
 ### **Cyera** - [~~AI Research Team Lead~~](https://www.comeet.com/jobs/cyera/17.008/ai-research-team-lead/75.277) (closed 2026-11-26)
 **Score:** 9/10 | **Location:** Tel Aviv, Israel
@@ -434,20 +460,4 @@
 **Score:** 5/10 | **Location:** Tel Aviv, Israel
 **Reasoning:** Interesting healthcare AI and LLM role, but heavier on clinical/audio unstructured data than core tabular production ML. `applied-ai` `healthcare-domain`
 
-### **Grove Ventures Portfolio (Getro)** - [~~Principal AI Research Cybersecurity Scientist (Israel / UK)~~](https://www.comeet.com/jobs/alice/D5.005/principal-ai-research-cybersecurity-scientist-israel--uk/D2.470) (closed 2026-11-05)
-**Score:** 8/10 | **Location:** Ramat Gan, Israel
-**Reasoning:** Principal AI role in cybersecurity in Ramat Gan strongly aligns with candidate's domain expertise and senior level. `sparse-description`
-
-### **Fetcherr** - [~~Data Science Team Lead~~](https://www.comeet.com/jobs/fetcherr/68.006/data-science-team-lead/1F.A5E-76.406) (closed 2026-11-05)
-**Score:** 8/10 | **Location:** Netanya, Israel
-**Reasoning:** Target DS Team Lead role in Netanya at a former employer, though formal team management history is a slight gap. `management-gap` `previous-employer`
-
-### **Tipalti** - [~~Applied AI Scientist~~](https://tipalti.com/jobs/?gh_jid=6222917004) (closed 2026-11-05)
-**Score:** 7/10 | **Location:** Tel Aviv District, Israel
-**Reasoning:** Applied AI scientist role focused on enterprise agentic systems and fintech domain, aligning well with production AI experience. `fintech-domain` `applied-ai`
-
-### **Nagomi Security** - [~~Security Researcher~~](https://www.comeet.com/jobs/NagomiSecurity/89.00B/security-researcher/92.B62) (closed 2026-11-05)
-**Score:** 7/10 | **Location:** Tel Aviv, Israel
-**Reasoning:** Senior security researcher role bridging exposure management, threat modeling, and agentic workflows at a Tel Aviv cyber startup. `cyber-security` `applied-ml` `location-ok`
-
-*(+11 older closed hidden)*
+*(+10 older closed hidden)*
