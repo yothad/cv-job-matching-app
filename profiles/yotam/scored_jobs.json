@@ -158,7 +158,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-04"
   },
   {
     "company": "PayPal Israel",
@@ -206,7 +207,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-04"
   },
   {
     "company": "Cyera",
@@ -760,22 +762,6 @@
     "status": "open"
   },
   {
-    "company": "Nimbleway",
-    "title": "Senior Team Lead - Data Pipelines & Agentic Web Extraction",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/nimbleway/09.00F/senior-team-lead---data-pipelines--agentic-web-extraction/CF.271",
-    "source_vc": "Target Global",
-    "score": 7,
-    "reasoning": "Senior Team Lead position combining data pipeline infrastructure and agentic AI systems in Tel Aviv.",
-    "flags": [
-      "lead-path-implied"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-02"
-  },
-  {
     "company": "Huskeys",
     "title": "Senior Security Researcher",
     "location": "Tel Aviv, Israel",
@@ -836,7 +822,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-04"
   },
   {
     "company": "Ironscales",
@@ -868,7 +855,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-04"
   },
   {
     "company": "Ocean Security",
@@ -1188,8 +1176,7 @@
     ],
     "scored_at": "2026-10-26",
     "first_seen": "2026-10-26",
-    "status": "closed",
-    "closed_at": "2026-11-23"
+    "status": "open"
   },
   {
     "company": "Grove Ventures Portfolio (Getro)",
@@ -1206,39 +1193,6 @@
     "first_seen": "2026-10-26",
     "status": "closed",
     "closed_at": "2026-11-05"
-  },
-  {
-    "company": "Grove Ventures Portfolio (Getro)",
-    "title": "Head of AI Safety & Security Research",
-    "location": "Ramat Gan, Israel",
-    "apply_url": "https://www.comeet.com/jobs/alice/D5.005/head-of-ai-safety--security-research/95.47A",
-    "source_vc": null,
-    "score": 8,
-    "reasoning": "Head of research title in AI security in Ramat Gan matches top leadership target, though formal management background may be queried.",
-    "flags": [
-      "management-gap",
-      "sparse-description"
-    ],
-    "scored_at": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "status": "closed",
-    "closed_at": "2026-11-02"
-  },
-  {
-    "company": "Grove Ventures Portfolio (Getro)",
-    "title": "Senior AI Security Researcher",
-    "location": "Ramat Gan, Israel",
-    "apply_url": "https://www.comeet.com/jobs/alice/D5.005/senior-ai-security-researcher/B5.47B",
-    "source_vc": null,
-    "score": 5,
-    "reasoning": "Good domain fit in cybersecurity and acceptable Ramat Gan location, but the job description is missing from the posting.",
-    "flags": [
-      "missing-jd"
-    ],
-    "scored_at": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "status": "closed",
-    "closed_at": "2026-11-02"
   },
   {
     "company": "OX Security",
@@ -1820,7 +1774,8 @@
     ],
     "scored_at": "2026-11-30",
     "first_seen": "2026-11-30",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-04"
   },
   {
     "company": "Ask Ai",
@@ -1891,6 +1846,71 @@
     ],
     "scored_at": "2026-11-30",
     "first_seen": "2026-11-30",
+    "status": "open"
+  },
+  {
+    "company": "Intuit Israel",
+    "title": "Senior AI scientist, GenAI, Foresight",
+    "location": "Petach Tikva, Israel",
+    "apply_url": "https://jobs.intuit.com/job/petah-tikva/senior-ai-scientist-genai-foresight/27595/104022792624",
+    "source_vc": null,
+    "score": 5,
+    "reasoning": "While located within radius at an established company, the posting lacks a job description to assess the machine learning craft.",
+    "flags": [
+      "missing-description",
+      "large-company"
+    ],
+    "scored_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "status": "open"
+  },
+  {
+    "company": "Google Israel",
+    "title": "Data Scientist, Research, Waze",
+    "location": "Tel Aviv, Israel",
+    "apply_url": "https://www.google.com/about/careers/applications/jobs/results/140415281305395910",
+    "source_vc": null,
+    "score": 7,
+    "reasoning": "Strong Senior Data Scientist position at a major tech company in Tel Aviv involving production ML and telemetry data.",
+    "flags": [
+      "large-company",
+      "research-title"
+    ],
+    "scored_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "status": "open"
+  },
+  {
+    "company": "Vertex Israel Portfolio (Getro)",
+    "title": "Applied AI Research Lead",
+    "location": "Tel Aviv District, Israel, Tel Aviv-Yafo, Israel",
+    "apply_url": "https://il.linkedin.com/jobs/view/applied-ai-research-lead-at-mosaic-ai-4496278297",
+    "source_vc": null,
+    "score": 5,
+    "reasoning": "Has an attractive lead title in Tel Aviv, but the missing description leaves the production ML scope unclear.",
+    "flags": [
+      "missing-description",
+      "lead-title"
+    ],
+    "scored_at": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "status": "open"
+  },
+  {
+    "company": "AlgoSec",
+    "title": "AI Enablement Team Lead, Israel",
+    "location": "Petach Tikva, Israel",
+    "apply_url": "https://www.comeet.com/jobs/algosec/71.006/ai-enablement-team-lead-israel/41.677",
+    "source_vc": null,
+    "score": 6,
+    "reasoning": "Offers a Team Lead role in a target location and domain, but the primary focus is LLM agent infrastructure and software enablement rather than core data science.",
+    "flags": [
+      "lead-title",
+      "llm-infra-focus",
+      "mlops-platform-focus"
+    ],
+    "scored_at": "2026-12-04",
+    "first_seen": "2026-12-04",
     "status": "open"
   }
 ]
