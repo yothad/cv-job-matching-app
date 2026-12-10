@@ -47,7 +47,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-10"
   },
   {
     "company": "SentinelOne",
@@ -836,24 +837,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
-  },
-  {
-    "company": "Team8 Portfolio (Comeet)",
-    "title": "Popai Health- AI Engineer",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/team8/61.003/popai-health--ai-engineer/F9.27C",
-    "source_vc": null,
-    "score": 5,
-    "reasoning": "Interesting healthcare AI and LLM role, but heavier on clinical/audio unstructured data than core tabular production ML.",
-    "flags": [
-      "applied-ai",
-      "healthcare-domain"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
     "status": "closed",
-    "closed_at": "2026-11-09"
+    "closed_at": "2026-12-10"
   },
   {
     "company": "Team8 Portfolio (Comeet)",
@@ -1106,7 +1091,8 @@
     ],
     "scored_at": "2026-10-26",
     "first_seen": "2026-10-26",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-10"
   },
   {
     "company": "OX Security",
@@ -1138,7 +1124,8 @@
     ],
     "scored_at": "2026-10-26",
     "first_seen": "2026-10-26",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-10"
   },
   {
     "company": "Fetcherr",
@@ -1185,7 +1172,8 @@
     ],
     "scored_at": "2026-10-26",
     "first_seen": "2026-10-26",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-10"
   },
   {
     "company": "SentinelOne",
@@ -1218,22 +1206,6 @@
     "scored_at": "2026-11-02",
     "first_seen": "2026-11-02",
     "status": "open"
-  },
-  {
-    "company": "Zyg",
-    "title": "Lead Data Scientist",
-    "location": "Tel Aviv-Yafo, Israel",
-    "apply_url": "https://boards.greenhouse.io/pagayais/jobs/8156624003",
-    "source_vc": "Viola",
-    "score": 8,
-    "reasoning": "Matches target Lead Data Scientist title in Tel Aviv, though job description details are missing.",
-    "flags": [
-      "missing-description"
-    ],
-    "scored_at": "2026-11-02",
-    "first_seen": "2026-11-02",
-    "status": "closed",
-    "closed_at": "2026-11-09"
   },
   {
     "company": "Grove Ventures Portfolio (Getro)",
@@ -1456,8 +1428,7 @@
     ],
     "scored_at": "2026-11-19",
     "first_seen": "2026-11-19",
-    "status": "closed",
-    "closed_at": "2026-11-23"
+    "status": "open"
   },
   {
     "company": "SentinelOne",
@@ -1565,7 +1536,8 @@
     "flags": [],
     "scored_at": "2026-11-26",
     "first_seen": "2026-11-26",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-10"
   },
   {
     "company": "Claroty",
@@ -1580,8 +1552,7 @@
     ],
     "scored_at": "2026-11-26",
     "first_seen": "2026-11-26",
-    "status": "closed",
-    "closed_at": "2026-12-07"
+    "status": "open"
   },
   {
     "company": "Terra Security",
@@ -1656,7 +1627,8 @@
     ],
     "scored_at": "2026-11-30",
     "first_seen": "2026-11-30",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-10"
   },
   {
     "company": "Ask Ai",
@@ -1856,7 +1828,8 @@
     ],
     "scored_at": "2026-12-07",
     "first_seen": "2026-12-07",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-10"
   },
   {
     "company": "Perimeter81",
@@ -1888,6 +1861,39 @@
     ],
     "scored_at": "2026-12-07",
     "first_seen": "2026-12-07",
+    "status": "open"
+  },
+  {
+    "company": "Nagomi Security",
+    "title": "Lead Cyber Data Scientist",
+    "location": "Tel Aviv, Israel",
+    "apply_url": "https://www.comeet.com/jobs/NagomiSecurity/89.00B/lead-cyber-data-scientist/87.675",
+    "source_vc": null,
+    "score": 10,
+    "reasoning": "Exceptional fit featuring a Lead title in cybersecurity, end-to-end production ML ownership, risk scoring, and ideal Tel Aviv location.",
+    "flags": [
+      "lead-role",
+      "cyber-security",
+      "production-ml"
+    ],
+    "scored_at": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "company": "Perimeter81",
+    "title": "ThreatCloud AI Architect",
+    "location": "Tel Aviv-Yafo, , Israel",
+    "apply_url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000165925039",
+    "source_vc": "Entrée Capital",
+    "score": 5,
+    "reasoning": "Relevant domain at an established cybersecurity company in Tel Aviv, but missing job details to confirm hands-on ML production scope.",
+    "flags": [
+      "description-missing",
+      "architect-role"
+    ],
+    "scored_at": "2026-12-10",
+    "first_seen": "2026-12-10",
     "status": "open"
   }
 ]
