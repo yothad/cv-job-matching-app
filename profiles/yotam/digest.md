@@ -1,5 +1,15 @@
 # Job Digest
 
+## 2026-12-15
+
+### **Claroty** - [Network Researcher Team Lead](https://www.comeet.com/jobs/Claroty/F2.004/network-researcher-team-lead/A3.670)
+**Score:** 6/10 | **Location:** Israel | **Applied:** 0 | **First seen:** 2026-12-15
+**Reasoning:** Offers a cybersecurity Team Lead position, but heavily emphasizes deep network protocol research over traditional data science leadership. `location-unclear` `domain-mismatch`
+
+### **Upwind** - [AI & Threats Engineering](https://www.comeet.com/jobs/upwind/49.004/ai--threats-engineering/D8.674)
+**Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-12-15
+**Reasoning:** Focuses primarily on threat intelligence research and LLM agent engineering rather than core production data science and machine learning. `llm-agent-focus` `not-core-ds`
+
 ## 2026-12-10
 
 ### **Nagomi Security** - [Lead Cyber Data Scientist](https://www.comeet.com/jobs/NagomiSecurity/89.00B/lead-cyber-data-scientist/87.675)
@@ -34,10 +44,6 @@
 
 ## 2026-12-04
 
-### **Google Israel** - [Data Scientist, Research, Waze](https://www.google.com/about/careers/applications/jobs/results/140415281305395910)
-**Score:** 7/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-12-04
-**Reasoning:** Strong Senior Data Scientist position at a major tech company in Tel Aviv involving production ML and telemetry data. `large-company` `research-title`
-
 ### **AlgoSec** - [AI Enablement Team Lead, Israel](https://www.comeet.com/jobs/algosec/71.006/ai-enablement-team-lead-israel/41.677)
 **Score:** 6/10 | **Location:** Petach Tikva, Israel | **Applied:** 0 | **First seen:** 2026-12-04
 **Reasoning:** Offers a Team Lead role in a target location and domain, but the primary focus is LLM agent infrastructure and software enablement rather than core data science. `lead-title` `llm-infra-focus` `mlops-platform-focus`
@@ -45,10 +51,6 @@
 ### **Intuit Israel** - [Senior AI scientist, GenAI, Foresight](https://jobs.intuit.com/job/petah-tikva/senior-ai-scientist-genai-foresight/27595/104022792624)
 **Score:** 5/10 | **Location:** Petach Tikva, Israel | **Applied:** 0 | **First seen:** 2026-12-04
 **Reasoning:** While located within radius at an established company, the posting lacks a job description to assess the machine learning craft. `missing-description` `large-company`
-
-### **Vertex Israel Portfolio (Getro)** - [Applied AI Research Lead](https://il.linkedin.com/jobs/view/applied-ai-research-lead-at-mosaic-ai-4496278297)
-**Score:** 5/10 | **Location:** Tel Aviv District, Israel, Tel Aviv-Yafo, Israel | **Applied:** 0 | **First seen:** 2026-12-04
-**Reasoning:** Has an attractive lead title in Tel Aviv, but the missing description leaves the production ML scope unclear. `missing-description` `lead-title`
 
 ## 2026-11-30
 
@@ -180,10 +182,6 @@
 
 ## 2026-10-20
 
-### **Kiva Systems (Amazon Robotics since 2012)** - [Senior Applied Scientist, Personalization, Personalization Strategic Initiatives Science](https://www.amazon.jobs/en/jobs/10379250/senior-applied-scientist-personalization-personalization-strategic-initiatives-science)
-**Score:** 9/10 | **Location:** Tel Aviv-Yafo, Tel Aviv, ISR | **Applied:** 0 | **First seen:** 2026-10-20
-**Reasoning:** Top-tier tech company offering a Senior Applied Scientist role focused on personalization and large-scale ML in Tel Aviv. `big-tech` `location-ok`
-
 ### **Backslash Security** - [Applied Data Science](https://www.comeet.com/jobs/backslash/98.004/applied-data-science/82.E61)
 **Score:** 9/10 | **Location:** Tel Aviv-Yafo, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Exceptional fit at an early-stage security startup building local intent-drift detection for AI agents, matching adversarial ML and security background. `cyber-security` `adversarial-ml` `startup`
@@ -259,14 +257,6 @@
 ### **Fetcherr** - [Data Scientist](https://www.comeet.com/jobs/fetcherr/68.006/data-scientist/B5.079)
 **Score:** 7/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Solid senior data scientist role focusing on causal uplift and pricing algorithms at a company the candidate already has familiarity with. `pricing-domain` `senior-ic`
-
-### **Fetcherr** - [MLOps Team Lead](https://www.comeet.com/jobs/fetcherr/68.006/mlops-team-lead/B8.E68)
-**Score:** 7/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
-**Reasoning:** Hands-on MLOps team lead role focusing on production pipelines and internal ML platforms at Fetcherr. `heavy-infra-engineering`
-
-### **Fetcherr** - [MLOps Team Lead](https://www.comeet.com/jobs/fetcherr/68.006/mlops-team-lead/B8.E68-9D.50A)
-**Score:** 7/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-10-20
-**Reasoning:** Identical MLOps team lead role based in Tel Aviv, providing a strong match for production ML ownership and commute radius. `heavy-infra-engineering`
 
 ### **Novee Security** - [AI Engineer](https://www.comeet.com/jobs/noveesecurity/AA.008/ai-engineer/80.071)
 **Score:** 7/10 | **Location:** Tel Aviv Office, Israel | **Applied:** 0 | **First seen:** 2026-10-20
@@ -356,7 +346,27 @@
 **Score:** 5/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Director-level infrastructure and MLOps management role requiring extensive direct engineering management experience beyond current scope. `management-gap` `director-title`
 
-## Recently closed (37)
+## Recently closed (38)
+
+### **Kiva Systems (Amazon Robotics since 2012)** - [~~Senior Applied Scientist, Personalization, Personalization Strategic Initiatives Science~~](https://www.amazon.jobs/en/jobs/10379250/senior-applied-scientist-personalization-personalization-strategic-initiatives-science) (closed 2026-12-15)
+**Score:** 9/10 | **Location:** Tel Aviv-Yafo, Tel Aviv, ISR
+**Reasoning:** Top-tier tech company offering a Senior Applied Scientist role focused on personalization and large-scale ML in Tel Aviv. `big-tech` `location-ok`
+
+### **Fetcherr** - [~~MLOps Team Lead~~](https://www.comeet.com/jobs/fetcherr/68.006/mlops-team-lead/B8.E68) (closed 2026-12-15)
+**Score:** 7/10 | **Location:** Netanya, Israel
+**Reasoning:** Hands-on MLOps team lead role focusing on production pipelines and internal ML platforms at Fetcherr. `heavy-infra-engineering`
+
+### **Fetcherr** - [~~MLOps Team Lead~~](https://www.comeet.com/jobs/fetcherr/68.006/mlops-team-lead/B8.E68-9D.50A) (closed 2026-12-15)
+**Score:** 7/10 | **Location:** Tel Aviv, Israel
+**Reasoning:** Identical MLOps team lead role based in Tel Aviv, providing a strong match for production ML ownership and commute radius. `heavy-infra-engineering`
+
+### **Google Israel** - [~~Data Scientist, Research, Waze~~](https://www.google.com/about/careers/applications/jobs/results/140415281305395910) (closed 2026-12-15)
+**Score:** 7/10 | **Location:** Tel Aviv, Israel
+**Reasoning:** Strong Senior Data Scientist position at a major tech company in Tel Aviv involving production ML and telemetry data. `large-company` `research-title`
+
+### **Vertex Israel Portfolio (Getro)** - [~~Applied AI Research Lead~~](https://il.linkedin.com/jobs/view/applied-ai-research-lead-at-mosaic-ai-4496278297) (closed 2026-12-15)
+**Score:** 5/10 | **Location:** Tel Aviv District, Israel, Tel Aviv-Yafo, Israel
+**Reasoning:** Has an attractive lead title in Tel Aviv, but the missing description leaves the production ML scope unclear. `missing-description` `lead-title`
 
 ### **Microsoft Israel** - [~~Senior Applied Scientist - Microsoft Security~~](https://apply.careers.microsoft.com/careers/job/1970393557073112) (closed 2026-12-10)
 **Score:** 9/10 | **Location:** Israel, Multiple Locations, Multiple Locations
@@ -458,24 +468,4 @@
 **Score:** 7/10 | **Location:** Tel Aviv, Israel
 **Reasoning:** Lead-oriented AI engineering role focusing on evaluation, workflows, and production pipelines at a top cyber startup within commute distance. `lead-path-implied` `cyber-domain`
 
-### **Nagomi Security** - [~~Security Research Team Lead~~](https://www.comeet.com/jobs/NagomiSecurity/89.00B/security-research-team-lead/1F.27F) (closed 2026-11-19)
-**Score:** 7/10 | **Location:** Tel Aviv, Israel
-**Reasoning:** Security research team lead role at a local cyber startup, combining security research with technical leadership and data insights. `cyber-security` `team-lead` `location-ok`
-
-### **Microsoft Israel** - [~~Senior Data Science~~](https://apply.careers.microsoft.com/careers/job/1970393557041799) (closed 2026-11-19)
-**Score:** 7/10 | **Location:** Israel, Tel Aviv, Herzliya
-**Reasoning:** Senior Data Scientist at Microsoft in Tel Aviv/Herzliya fits target #5 large company criteria, though job details are missing. `description-missing`
-
-### **Zeroport** - [~~Senior AI Engineer~~](https://www.comeet.com/jobs/zeroport/7A.00E/senior-ai-engineer/D9.960) (closed 2026-11-19)
-**Score:** 6/10 | **Location:** Herzliya, Israel
-**Reasoning:** Senior AI engineer building edge-based autonomous agent systems, blending strong technical fit with heavy LLM/agent infrastructure focus. `llm-focus`
-
-### **Ocean Security** - [~~AI Engineer- Detection & Agents~~](https://www.comeet.com/jobs/ocean_security/F9.001/ai-engineer--detection--agents/E8.E6E) (closed 2026-11-16)
-**Score:** 9/10 | **Location:** Office, Israel
-**Reasoning:** Excellent fit for an AI Engineer building detection systems and autonomous agents at an email security company in Israel, matching security and anomaly detection background. `security-domain` `production-ml` `israel-location`
-
-### **Kiva Systems (Amazon Robotics since 2012)** - [~~Applied Scientist, Personalization, Personalization~~](https://www.amazon.jobs/en/jobs/10454802/applied-scientist-personalization-personalization) (closed 2026-11-16)
-**Score:** 8/10 | **Location:** Tel Aviv-Yafo, Tel Aviv, ISR
-**Reasoning:** Duplicate listing for the Amazon personalization Applied Scientist role in Tel Aviv, representing a strong fit in a large established company. `large-established-company` `production-ml`
-
-*(+7 older closed hidden)*
+*(+8 older closed hidden)*
