@@ -1,5 +1,23 @@
 # Job Digest
 
+## 2026-12-17
+
+### **Wiz** - [Vulnerability Research Engineer](https://www.wiz.io/careers/job/4717435006/:title?gh_jid=4717435006)
+**Score:** 6/10 | **Location:** Tel Aviv | **Applied:** 0 | **First seen:** 2026-12-17
+**Reasoning:** Top cyber company in Tel Aviv, but the role focuses on offensive security research and AI agents rather than production ML systems. `wrong-domain` `research-focus`
+
+### **Kiva Systems (Amazon Robotics since 2012)** - [Data Scientist, Prime Video Sports](https://www.amazon.jobs/en/jobs/10629619/data-scientist-prime-video-sports)
+**Score:** 6/10 | **Location:** Tel Aviv-Yafo, Tel Aviv, ISR | **Applied:** 0 | **First seen:** 2026-12-17
+**Reasoning:** Big tech opportunity in Tel Aviv, but the role focuses heavily on A/B testing and experimentation rather than shipping production ML models. `analytics-heavy` `ic-role`
+
+### **Intuit Israel** - [Fraud Red Team, Security Researcher 2](https://jobs.intuit.com/job/petah-tikva/fraud-red-team-security-researcher-2/27595/104674061248)
+**Score:** 5/10 | **Location:** Petach Tikva, Israel | **Applied:** 0 | **First seen:** 2026-12-17
+**Reasoning:** Great location and domain match in fraud, but the security researcher/red team title reflects offensive research rather than production data science. `wrong-domain` `mid-level-title`
+
+### **Irregular** - [Empirical AI Security Researcher](https://jobs.ashbyhq.com/Irregular/b1188ea1-9e8e-4d1b-8926-97a108cae899/application)
+**Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-12-17
+**Reasoning:** Strong AI cyber security domain in Tel Aviv, but the work is centered on empirical security evaluation and research rather than production ML. `pure-research` `ic-role`
+
 ## 2026-12-15
 
 ### **Claroty** - [Network Researcher Team Lead](https://www.comeet.com/jobs/Claroty/F2.004/network-researcher-team-lead/A3.670)
@@ -79,10 +97,6 @@
 ### **Terra Security** - [Agentic Intelligence Scientist](https://www.comeet.com/jobs/terrasecurity/1B.006/agentic-intelligence-scientist/8E.57B)
 **Score:** 8/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-11-26
 **Reasoning:** Strong applied agentic intelligence scientist role in a security startup with great statistical and production ML ownership. `llm-not-security`
-
-### **Bright Data** - [Data Scientist (Core R&D)](https://www.comeet.com/jobs/brightdata/88.007/data-scientist-core-rd/36.57A)
-**Score:** 7/10 | **Location:** Bright Data, Israel | **Applied:** 0 | **First seen:** 2026-11-26
-**Reasoning:** Strong hands-on end-to-end data scientist role with classical ML, GBDTs, and production deployment on massive web traffic data.
 
 ### **Bright Data** - [Data Scientist (Core R&D)](https://www.comeet.com/jobs/brightdata/88.007/data-scientist-core-rd/9E.57E)
 **Score:** 7/10 | **Location:** Bright Data, Israel | **Applied:** 0 | **First seen:** 2026-11-26
@@ -326,10 +340,6 @@
 **Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Research engineer role at a frontier AI security lab in Tel Aviv involving evaluation pipelines and agent frameworks, providing an interesting domain fit but lacking explicit leadership scope. `management-gap`
 
-### **BridgeWise** - [Engineering Team Lead](https://www.comeet.com/jobs/bridgewise/F9.009/engineering-team-lead/4A.373)
-**Score:** 5/10 | **Location:** Ramat Gan, IL, Israel | **Applied:** 0 | **First seen:** 2026-10-20
-**Reasoning:** Engineering Team Lead role in Ramat Gan involving high-scale financial platforms, but leans software/architecture rather than machine learning. `management-gap` `wrong-domain`
-
 ### **Oligo Security** - [Linux Security Researcher](https://www.comeet.com/jobs/oligosecurity/5A.00B/linux-security-researcher/DC.952)
 **Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Linux security researcher role at Oligo Security in Tel Aviv involving detection algorithms, but leans heavily towards security research rather than DS. `wrong-domain`
@@ -346,7 +356,15 @@
 **Score:** 5/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Director-level infrastructure and MLOps management role requiring extensive direct engineering management experience beyond current scope. `management-gap` `director-title`
 
-## Recently closed (38)
+## Recently closed (35)
+
+### **Bright Data** - [~~Data Scientist (Core R&D)~~](https://www.comeet.com/jobs/brightdata/88.007/data-scientist-core-rd/36.57A) (closed 2026-12-17)
+**Score:** 7/10 | **Location:** Bright Data, Israel
+**Reasoning:** Strong hands-on end-to-end data scientist role with classical ML, GBDTs, and production deployment on massive web traffic data.
+
+### **BridgeWise** - [~~Engineering Team Lead~~](https://www.comeet.com/jobs/bridgewise/F9.009/engineering-team-lead/4A.373) (closed 2026-12-17)
+**Score:** 5/10 | **Location:** Ramat Gan, IL, Israel
+**Reasoning:** Engineering Team Lead role in Ramat Gan involving high-scale financial platforms, but leans software/architecture rather than machine learning. `management-gap` `wrong-domain`
 
 ### **Kiva Systems (Amazon Robotics since 2012)** - [~~Senior Applied Scientist, Personalization, Personalization Strategic Initiatives Science~~](https://www.amazon.jobs/en/jobs/10379250/senior-applied-scientist-personalization-personalization-strategic-initiatives-science) (closed 2026-12-15)
 **Score:** 9/10 | **Location:** Tel Aviv-Yafo, Tel Aviv, ISR
@@ -460,12 +478,4 @@
 **Score:** 6/10 | **Location:** Tel Aviv District, Israel
 **Reasoning:** AI platform team lead role at Cato Networks combining security infrastructure and team leadership, but heavily weighted toward MLOps and inference infra rather than DS modeling. `heavy-infra` `management-gap`
 
-### **TLV Partners Portfolio (Getro)** - [~~AI Engineer~~](https://boards.greenhouse.io/unframe/jobs/5036369101) (closed 2026-11-23)
-**Score:** 5/10 | **Location:** Tel Aviv District, Israel, Tel Aviv-Yafo, Israel
-**Reasoning:** Location works in Tel Aviv, but the description is missing and AI Engineer titles at early-stage startups often skew towards pure LLM agents. `description-missing`
-
-### **Upwind** - [~~AI Engineering Lead~~](https://www.comeet.com/jobs/upwind/49.004/ai-engineering-lead/4C.C69) (closed 2026-11-19)
-**Score:** 7/10 | **Location:** Tel Aviv, Israel
-**Reasoning:** Lead-oriented AI engineering role focusing on evaluation, workflows, and production pipelines at a top cyber startup within commute distance. `lead-path-implied` `cyber-domain`
-
-*(+8 older closed hidden)*
+*(+5 older closed hidden)*

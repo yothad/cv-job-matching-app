@@ -245,23 +245,6 @@
   },
   {
     "company": "Upwind",
-    "title": "AI Engineer",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/upwind/49.004/ai-engineer/5C.375",
-    "source_vc": "Cyberstarts",
-    "score": 6,
-    "reasoning": "Hands-on AI engineer role building cloud security agents at an early-stage cyber company in Tel Aviv, aligning with his background and location.",
-    "flags": [
-      "llm-not-security",
-      "cyber-domain"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-16"
-  },
-  {
-    "company": "Upwind",
     "title": "AI Engineering Lead",
     "location": "Tel Aviv, Israel",
     "apply_url": "https://www.comeet.com/jobs/upwind/49.004/ai-engineering-lead/4C.C69",
@@ -435,23 +418,6 @@
   },
   {
     "company": "Kiva Systems (Amazon Robotics since 2012)",
-    "title": "Applied Scientist, Personalization, Personalization",
-    "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
-    "apply_url": "https://www.amazon.jobs/en/jobs/10454802/applied-scientist-personalization-personalization",
-    "source_vc": "Bain Capital Ventures",
-    "score": 8,
-    "reasoning": "Duplicate listing for the Amazon personalization Applied Scientist role in Tel Aviv, representing a strong fit in a large established company.",
-    "flags": [
-      "large-established-company",
-      "production-ml"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-16"
-  },
-  {
-    "company": "Kiva Systems (Amazon Robotics since 2012)",
     "title": "Applied Scientist, Personalization, Personalization Strategic Initiatives Science",
     "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
     "apply_url": "https://www.amazon.jobs/en/jobs/10442965/applied-scientist-personalization-personalization-strategic-initiatives-science",
@@ -612,7 +578,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-17"
   },
   {
     "company": "Honeycomb Insurance",
@@ -772,24 +739,6 @@
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
     "status": "open"
-  },
-  {
-    "company": "Ocean Security",
-    "title": "AI Engineer- Detection & Agents",
-    "location": "Office, Israel",
-    "apply_url": "https://www.comeet.com/jobs/ocean_security/F9.001/ai-engineer--detection--agents/E8.E6E",
-    "source_vc": null,
-    "score": 9,
-    "reasoning": "Excellent fit for an AI Engineer building detection systems and autonomous agents at an email security company in Israel, matching security and anomaly detection background.",
-    "flags": [
-      "security-domain",
-      "production-ml",
-      "israel-location"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-16"
   },
   {
     "company": "Qodo",
@@ -1289,39 +1238,6 @@
     "closed_at": "2026-11-26"
   },
   {
-    "company": "TLV Partners Portfolio (Getro)",
-    "title": "Applied AI Engineer",
-    "location": "Tel Aviv District, Israel, Tel Aviv-Yafo, Israel",
-    "apply_url": "https://boards.greenhouse.io/unframe/jobs/5032551101",
-    "source_vc": null,
-    "score": 5,
-    "reasoning": "Title and location match target preferences, but the missing description prevents verifying the production ML scope.",
-    "flags": [
-      "description-missing"
-    ],
-    "scored_at": "2026-11-12",
-    "first_seen": "2026-11-12",
-    "status": "closed",
-    "closed_at": "2026-11-16"
-  },
-  {
-    "company": "Grove Ventures Portfolio (Getro)",
-    "title": "Data Science Lead",
-    "location": "Ra'anana, Israel",
-    "apply_url": "https://www.opmed.ai/careers/data-science-lead",
-    "source_vc": null,
-    "score": 7,
-    "reasoning": "Data Science Lead title located in Ra'anana directly hits top priority preferences, though job details are omitted.",
-    "flags": [
-      "description-missing",
-      "lead-role"
-    ],
-    "scored_at": "2026-11-12",
-    "first_seen": "2026-11-12",
-    "status": "closed",
-    "closed_at": "2026-11-16"
-  },
-  {
     "company": "Microsoft Israel",
     "title": "Senior Data Science",
     "location": "Israel, Tel Aviv, Herzliya",
@@ -1518,7 +1434,8 @@
     "flags": [],
     "scored_at": "2026-11-26",
     "first_seen": "2026-11-26",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-17"
   },
   {
     "company": "Bright Data",
@@ -1866,6 +1783,70 @@
     ],
     "scored_at": "2026-12-15",
     "first_seen": "2026-12-15",
+    "status": "open"
+  },
+  {
+    "company": "Wiz",
+    "title": "Vulnerability Research Engineer",
+    "location": "Tel Aviv",
+    "apply_url": "https://www.wiz.io/careers/job/4717435006/:title?gh_jid=4717435006",
+    "source_vc": "a16z",
+    "score": 6,
+    "reasoning": "Top cyber company in Tel Aviv, but the role focuses on offensive security research and AI agents rather than production ML systems.",
+    "flags": [
+      "wrong-domain",
+      "research-focus"
+    ],
+    "scored_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "status": "open"
+  },
+  {
+    "company": "Intuit Israel",
+    "title": "Fraud Red Team, Security Researcher 2",
+    "location": "Petach Tikva, Israel",
+    "apply_url": "https://jobs.intuit.com/job/petah-tikva/fraud-red-team-security-researcher-2/27595/104674061248",
+    "source_vc": null,
+    "score": 5,
+    "reasoning": "Great location and domain match in fraud, but the security researcher/red team title reflects offensive research rather than production data science.",
+    "flags": [
+      "wrong-domain",
+      "mid-level-title"
+    ],
+    "scored_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "status": "open"
+  },
+  {
+    "company": "Kiva Systems (Amazon Robotics since 2012)",
+    "title": "Data Scientist, Prime Video Sports",
+    "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
+    "apply_url": "https://www.amazon.jobs/en/jobs/10629619/data-scientist-prime-video-sports",
+    "source_vc": "Bain Capital Ventures",
+    "score": 6,
+    "reasoning": "Big tech opportunity in Tel Aviv, but the role focuses heavily on A/B testing and experimentation rather than shipping production ML models.",
+    "flags": [
+      "analytics-heavy",
+      "ic-role"
+    ],
+    "scored_at": "2026-12-17",
+    "first_seen": "2026-12-17",
+    "status": "open"
+  },
+  {
+    "company": "Irregular",
+    "title": "Empirical AI Security Researcher",
+    "location": "Tel Aviv, Israel",
+    "apply_url": "https://jobs.ashbyhq.com/Irregular/b1188ea1-9e8e-4d1b-8926-97a108cae899/application",
+    "source_vc": null,
+    "score": 5,
+    "reasoning": "Strong AI cyber security domain in Tel Aviv, but the work is centered on empirical security evaluation and research rather than production ML.",
+    "flags": [
+      "pure-research",
+      "ic-role"
+    ],
+    "scored_at": "2026-12-17",
+    "first_seen": "2026-12-17",
     "status": "open"
   }
 ]
