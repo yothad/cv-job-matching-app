@@ -1,5 +1,19 @@
 # Job Digest
 
+## 2026-12-21
+
+### **Claroty** - [AI Engineer](https://www.comeet.com/jobs/Claroty/F2.004/ai-engineer/2E.57C)
+**Score:** 6/10 | **Location:** Israel | **Applied:** 0 | **First seen:** 2026-12-21
+**Reasoning:** Applied AI and agentic security workflows at a cyber company in Israel, matching background well although focused heavily on LLM/agent frameworks. `cyber-security` `llm-agents`
+
+### **Linx** - [Security Researcher - CTO Office](https://www.comeet.com/jobs/linxsecurity/99.00C/security-researcher---cto-office/2A.57A)
+**Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-12-21
+**Reasoning:** Security research role in Tel Aviv focusing on identity security, but lacks explicit machine learning production ownership. `security-research` `ml-unclear`
+
+### **Perimeter81** - [Senior Threat Intelligence Researcher](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168253720)
+**Score:** 5/10 | **Location:** Tel Aviv-Yafo, Tel Aviv District, Israel | **Applied:** 0 | **First seen:** 2026-12-21
+**Reasoning:** Threat intelligence research role at Check Point/Perimeter 81 in Tel Aviv, matching domain but missing explicit ML engineering depth. `cyber-security` `ml-unclear`
+
 ## 2026-12-17
 
 ### **Wiz** - [Vulnerability Research Engineer](https://www.wiz.io/careers/job/4717435006/:title?gh_jid=4717435006)
@@ -125,10 +139,6 @@
 ### **SentinelOne** - [Staff Data Scientist](https://www.sentinelone.com/jobs/?gh_jid=8206876003)
 **Score:** 8/10 | **Location:** Israel | **Applied:** 0 | **First seen:** 2026-11-19
 **Reasoning:** Staff Data Scientist at SentinelOne in Israel; great domain and company fit, though titled Staff which is slightly senior. `cyber-domain` `senior-title`
-
-### **Google Israel** - [Senior Data Scientist](https://www.google.com/about/careers/applications/jobs/results/131334351420826310)
-**Score:** 7/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-11-19
-**Reasoning:** Senior Data Scientist at Google Israel in Tel Aviv; strong established tech company brand and solid analytics/ML requirements within commute range. `big-tech`
 
 ### **Intuit Israel** - [Staff AI Scientist for Intuit Cyber Security](https://jobs.intuit.com/job/petah-tikva/staff-ai-scientist-for-intuit-cyber-security/27595/103517101168)
 **Score:** 6/10 | **Location:** Petach Tikva, Israel | **Applied:** 0 | **First seen:** 2026-11-19
@@ -356,7 +366,11 @@
 **Score:** 5/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Director-level infrastructure and MLOps management role requiring extensive direct engineering management experience beyond current scope. `management-gap` `director-title`
 
-## Recently closed (35)
+## Recently closed (32)
+
+### **Google Israel** - [~~Senior Data Scientist~~](https://www.google.com/about/careers/applications/jobs/results/131334351420826310) (closed 2026-12-21)
+**Score:** 7/10 | **Location:** Tel Aviv, Israel
+**Reasoning:** Senior Data Scientist at Google Israel in Tel Aviv; strong established tech company brand and solid analytics/ML requirements within commute range. `big-tech`
 
 ### **Bright Data** - [~~Data Scientist (Core R&D)~~](https://www.comeet.com/jobs/brightdata/88.007/data-scientist-core-rd/36.57A) (closed 2026-12-17)
 **Score:** 7/10 | **Location:** Bright Data, Israel
@@ -474,8 +488,4 @@
 **Score:** 7/10 | **Location:** Tel Aviv, Israel
 **Reasoning:** AI Researcher role at a top-tier cyber company involving end-to-end production ML and LLM applications. `cyber-security` `applied-ml`
 
-### **Cato Networks** - [~~AI Security - AI Platform Team Lead~~](https://www.catonetworks.com/careers/careers-post/4874416101?gh_jid=4874416101) (closed 2026-11-23)
-**Score:** 6/10 | **Location:** Tel Aviv District, Israel
-**Reasoning:** AI platform team lead role at Cato Networks combining security infrastructure and team leadership, but heavily weighted toward MLOps and inference infra rather than DS modeling. `heavy-infra` `management-gap`
-
-*(+5 older closed hidden)*
+*(+2 older closed hidden)*

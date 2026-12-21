@@ -245,23 +245,6 @@
   },
   {
     "company": "Upwind",
-    "title": "AI Engineering Lead",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/upwind/49.004/ai-engineering-lead/4C.C69",
-    "source_vc": "Cyberstarts",
-    "score": 7,
-    "reasoning": "Lead-oriented AI engineering role focusing on evaluation, workflows, and production pipelines at a top cyber startup within commute distance.",
-    "flags": [
-      "lead-path-implied",
-      "cyber-domain"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-19"
-  },
-  {
-    "company": "Upwind",
     "title": "Cloud Security Researcher",
     "location": "Tel Aviv, Israel",
     "apply_url": "https://www.comeet.com/jobs/upwind/49.004/cloud-security-researcher/14.078",
@@ -484,24 +467,6 @@
     "status": "open"
   },
   {
-    "company": "Nagomi Security",
-    "title": "Security Research Team Lead",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/NagomiSecurity/89.00B/security-research-team-lead/1F.27F",
-    "source_vc": null,
-    "score": 7,
-    "reasoning": "Security research team lead role at a local cyber startup, combining security research with technical leadership and data insights.",
-    "flags": [
-      "cyber-security",
-      "team-lead",
-      "location-ok"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-19"
-  },
-  {
     "company": "IVIX",
     "title": "AI Team Lead",
     "location": "Tel Aviv Office, Israel",
@@ -674,22 +639,6 @@
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
     "status": "open"
-  },
-  {
-    "company": "Zeroport",
-    "title": "Senior AI Engineer",
-    "location": "Herzliya, Israel",
-    "apply_url": "https://www.comeet.com/jobs/zeroport/7A.00E/senior-ai-engineer/D9.960",
-    "source_vc": "Elron Ventures",
-    "score": 6,
-    "reasoning": "Senior AI engineer building edge-based autonomous agent systems, blending strong technical fit with heavy LLM/agent infrastructure focus.",
-    "flags": [
-      "llm-focus"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-19"
   },
   {
     "company": "Ironscales",
@@ -1238,22 +1187,6 @@
     "closed_at": "2026-11-26"
   },
   {
-    "company": "Microsoft Israel",
-    "title": "Senior Data Science",
-    "location": "Israel, Tel Aviv, Herzliya",
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557041799",
-    "source_vc": null,
-    "score": 7,
-    "reasoning": "Senior Data Scientist at Microsoft in Tel Aviv/Herzliya fits target #5 large company criteria, though job details are missing.",
-    "flags": [
-      "description-missing"
-    ],
-    "scored_at": "2026-11-16",
-    "first_seen": "2026-11-16",
-    "status": "closed",
-    "closed_at": "2026-11-19"
-  },
-  {
     "company": "TLV Partners Portfolio (Getro)",
     "title": "AI Engineer",
     "location": "Tel Aviv District, Israel, Tel Aviv-Yafo, Israel",
@@ -1329,7 +1262,8 @@
     ],
     "scored_at": "2026-11-19",
     "first_seen": "2026-11-19",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-21"
   },
   {
     "company": "Cyera",
@@ -1847,6 +1781,54 @@
     ],
     "scored_at": "2026-12-17",
     "first_seen": "2026-12-17",
+    "status": "open"
+  },
+  {
+    "company": "Linx",
+    "title": "Security Researcher - CTO Office",
+    "location": "Tel Aviv, Israel",
+    "apply_url": "https://www.comeet.com/jobs/linxsecurity/99.00C/security-researcher---cto-office/2A.57A",
+    "source_vc": "Cyberstarts",
+    "score": 5,
+    "reasoning": "Security research role in Tel Aviv focusing on identity security, but lacks explicit machine learning production ownership.",
+    "flags": [
+      "security-research",
+      "ml-unclear"
+    ],
+    "scored_at": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "status": "open"
+  },
+  {
+    "company": "Claroty",
+    "title": "AI Engineer",
+    "location": "Israel",
+    "apply_url": "https://www.comeet.com/jobs/Claroty/F2.004/ai-engineer/2E.57C",
+    "source_vc": "Red Dot Capital",
+    "score": 6,
+    "reasoning": "Applied AI and agentic security workflows at a cyber company in Israel, matching background well although focused heavily on LLM/agent frameworks.",
+    "flags": [
+      "cyber-security",
+      "llm-agents"
+    ],
+    "scored_at": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "status": "open"
+  },
+  {
+    "company": "Perimeter81",
+    "title": "Senior Threat Intelligence Researcher",
+    "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+    "apply_url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168253720",
+    "source_vc": "Entrée Capital",
+    "score": 5,
+    "reasoning": "Threat intelligence research role at Check Point/Perimeter 81 in Tel Aviv, matching domain but missing explicit ML engineering depth.",
+    "flags": [
+      "cyber-security",
+      "ml-unclear"
+    ],
+    "scored_at": "2026-12-21",
+    "first_seen": "2026-12-21",
     "status": "open"
   }
 ]
