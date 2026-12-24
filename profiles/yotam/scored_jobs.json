@@ -81,23 +81,6 @@
   },
   {
     "company": "Cato Networks",
-    "title": "AI Security - AI Platform Team Lead",
-    "location": "Tel Aviv District, Israel",
-    "apply_url": "https://www.catonetworks.com/careers/careers-post/4874416101?gh_jid=4874416101",
-    "source_vc": "Lightspeed Israel",
-    "score": 6,
-    "reasoning": "AI platform team lead role at Cato Networks combining security infrastructure and team leadership, but heavily weighted toward MLOps and inference infra rather than DS modeling.",
-    "flags": [
-      "heavy-infra",
-      "management-gap"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-23"
-  },
-  {
-    "company": "Cato Networks",
     "title": "AI Security - Applied AI Researcher",
     "location": "Tel Aviv District, Israel",
     "apply_url": "https://www.catonetworks.com/careers/careers-post/4784152101?gh_jid=4784152101",
@@ -195,23 +178,6 @@
     "closed_at": "2026-11-26"
   },
   {
-    "company": "Cyera",
-    "title": "AI Researcher",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/cyera/17.008/ai-researcher/2B.D67",
-    "source_vc": "Cyberstarts",
-    "score": 7,
-    "reasoning": "AI Researcher role at a top-tier cyber company involving end-to-end production ML and LLM applications.",
-    "flags": [
-      "cyber-security",
-      "applied-ml"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-23"
-  },
-  {
     "company": "Linx",
     "title": "AI Engineer",
     "location": "Tel Aviv, Israel",
@@ -225,7 +191,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-24"
   },
   {
     "company": "Surf Ai",
@@ -464,7 +431,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-24"
   },
   {
     "company": "IVIX",
@@ -769,7 +737,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-24"
   },
   {
     "company": "Fetcherr",
@@ -1152,7 +1121,8 @@
     ],
     "scored_at": "2026-11-09",
     "first_seen": "2026-11-09",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-24"
   },
   {
     "company": "Cyera",
@@ -1185,22 +1155,6 @@
     "first_seen": "2026-11-12",
     "status": "closed",
     "closed_at": "2026-11-26"
-  },
-  {
-    "company": "TLV Partners Portfolio (Getro)",
-    "title": "AI Engineer",
-    "location": "Tel Aviv District, Israel, Tel Aviv-Yafo, Israel",
-    "apply_url": "https://boards.greenhouse.io/unframe/jobs/5036369101",
-    "source_vc": null,
-    "score": 5,
-    "reasoning": "Location works in Tel Aviv, but the description is missing and AI Engineer titles at early-stage startups often skew towards pure LLM agents.",
-    "flags": [
-      "description-missing"
-    ],
-    "scored_at": "2026-11-16",
-    "first_seen": "2026-11-16",
-    "status": "closed",
-    "closed_at": "2026-11-23"
   },
   {
     "company": "SentinelOne",
@@ -1797,7 +1751,8 @@
     ],
     "scored_at": "2026-12-21",
     "first_seen": "2026-12-21",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-24"
   },
   {
     "company": "Claroty",
@@ -1829,6 +1784,38 @@
     ],
     "scored_at": "2026-12-21",
     "first_seen": "2026-12-21",
+    "status": "open"
+  },
+  {
+    "company": "Linx",
+    "title": "AI Engineer",
+    "location": "Tel Aviv, Israel",
+    "apply_url": "https://www.comeet.com/jobs/linxsecurity/99.00C/ai-engineer/E6.773",
+    "source_vc": "Cyberstarts",
+    "score": 5,
+    "reasoning": "AI engineer role building LLM apps and agents in cybersecurity, but requires 6+ years of backend systems development.",
+    "flags": [
+      "heavy-infra",
+      "llm-not-security"
+    ],
+    "scored_at": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "status": "open"
+  },
+  {
+    "company": "Perimeter81",
+    "title": "R&D Team Lead - Threat Exposure Management (TEM)",
+    "location": "Tel Aviv-Yafo, , Israel",
+    "apply_url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168870439",
+    "source_vc": "Entrée Capital",
+    "score": 7,
+    "reasoning": "R&D Team Lead role in threat exposure management at a major cyber company (Perimeter 81/Check Point) matching leadership goals.",
+    "flags": [
+      "lead-path-implied",
+      "location-unclear"
+    ],
+    "scored_at": "2026-12-24",
+    "first_seen": "2026-12-24",
     "status": "open"
   }
 ]
