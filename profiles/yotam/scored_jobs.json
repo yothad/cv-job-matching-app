@@ -125,7 +125,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-28"
   },
   {
     "company": "Anecdotes",
@@ -159,23 +160,6 @@
     "first_seen": "2026-10-20",
     "status": "closed",
     "closed_at": "2026-12-04"
-  },
-  {
-    "company": "Cyera",
-    "title": "AI Research Team Lead",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/cyera/17.008/ai-research-team-lead/75.277",
-    "source_vc": "Cyberstarts",
-    "score": 9,
-    "reasoning": "AI Research Team Lead role in Tel Aviv combining team leadership, production ML, NLP, and agentic workflows in the cyber domain.",
-    "flags": [
-      "lead-path-implied",
-      "cyber-security"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-26"
   },
   {
     "company": "Linx",
@@ -364,7 +348,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-28"
   },
   {
     "company": "Kiva Systems (Amazon Robotics since 2012)",
@@ -380,7 +365,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-28"
   },
   {
     "company": "Kiva Systems (Amazon Robotics since 2012)",
@@ -398,23 +384,6 @@
     "first_seen": "2026-10-20",
     "status": "closed",
     "closed_at": "2026-12-15"
-  },
-  {
-    "company": "Kiva Systems (Amazon Robotics since 2012)",
-    "title": "Applied Scientist, Personalization, Personalization Strategic Initiatives Science",
-    "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
-    "apply_url": "https://www.amazon.jobs/en/jobs/10379251/applied-scientist-personalization-personalization-strategic-initiatives-science",
-    "source_vc": "Bain Capital Ventures",
-    "score": 9,
-    "reasoning": "Identical scope to the senior position at Amazon Personalization in Tel Aviv, highly aligned with production ML ownership.",
-    "flags": [
-      "big-tech",
-      "location-ok"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-26"
   },
   {
     "company": "Backslash Security",
@@ -546,23 +515,6 @@
   },
   {
     "company": "Sett",
-    "title": "Engineering Team Lead",
-    "location": "Tel Aviv Office, Israel",
-    "apply_url": "https://www.comeet.com/jobs/sett/4A.00B/engineering-team-lead/20.F61",
-    "source_vc": "Greenfield Partners",
-    "score": 8,
-    "reasoning": "Engineering Team Lead role at an AI-focused startup in Tel Aviv matching leadership goals and technical background.",
-    "flags": [
-      "lead-path-implied",
-      "adtech-adjacent"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-26"
-  },
-  {
-    "company": "Sett",
     "title": "Lead Research Scientist",
     "location": "Tel Aviv Office, Israel",
     "apply_url": "https://www.comeet.com/jobs/sett/4A.00B/lead-research-scientist/8C.271",
@@ -575,7 +527,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-28"
   },
   {
     "company": "Huskeys",
@@ -868,23 +821,6 @@
     "status": "open"
   },
   {
-    "company": "Oak",
-    "title": "Senior AI Engineer ",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://jobs.ashbyhq.com/oak/df4fb989-1cea-4d10-a946-abeeb4887943/application",
-    "source_vc": "Hetz Ventures",
-    "score": 5,
-    "reasoning": "AI engineer role focusing on agentic infrastructure and LLM systems, located in Tel Aviv, though leaning towards backend/agent engineering rather than core data science.",
-    "flags": [
-      "applied-ai",
-      "backend-heavy"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-26"
-  },
-  {
     "company": "Team8 Portfolio (Comeet)",
     "title": "Bluespine-AI Engineer",
     "location": "Tel Aviv, Israel",
@@ -979,22 +915,6 @@
     "first_seen": "2026-10-26",
     "status": "closed",
     "closed_at": "2026-12-10"
-  },
-  {
-    "company": "Fetcherr",
-    "title": "Data Scientist - Time Series Forecasting",
-    "location": "Netanya, Israel",
-    "apply_url": "https://www.comeet.com/jobs/fetcherr/68.006/data-scientist---time-series-forecasting/F6.47E",
-    "source_vc": null,
-    "score": 8,
-    "reasoning": "Direct match for time-series forecasting and production ML craft in Netanya, though titled as IC level at a former employer.",
-    "flags": [
-      "former-employer"
-    ],
-    "scored_at": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "status": "closed",
-    "closed_at": "2026-11-26"
   },
   {
     "company": "Novee Security",
@@ -1138,23 +1058,6 @@
     "scored_at": "2026-11-12",
     "first_seen": "2026-11-12",
     "status": "open"
-  },
-  {
-    "company": "AI21 Labs",
-    "title": "Deep Learning Team Lead",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/ai21/E6.001/deep-learning-team-lead/AE.475",
-    "source_vc": "Pitango",
-    "score": 5,
-    "reasoning": "Offers a team lead title in Tel Aviv, but focuses on deep LLM core infrastructure and distributed training rather than production ML.",
-    "flags": [
-      "llm-infra-focus",
-      "infra-focus"
-    ],
-    "scored_at": "2026-11-12",
-    "first_seen": "2026-11-12",
-    "status": "closed",
-    "closed_at": "2026-11-26"
   },
   {
     "company": "SentinelOne",
@@ -1768,7 +1671,8 @@
     ],
     "scored_at": "2026-12-21",
     "first_seen": "2026-12-21",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-28"
   },
   {
     "company": "Perimeter81",
@@ -1816,6 +1720,52 @@
     ],
     "scored_at": "2026-12-24",
     "first_seen": "2026-12-24",
+    "status": "open"
+  },
+  {
+    "company": "Zyg",
+    "title": "Data Scientist - Product Builder",
+    "location": "Israel",
+    "apply_url": "https://www.comeet.com/jobs/guesty/10.000/data-scientist---product-builder/08.774",
+    "source_vc": "Viola",
+    "score": 5,
+    "reasoning": "Missing job description text prevents full evaluation of scope and technical requirements.",
+    "flags": [
+      "missing-description"
+    ],
+    "scored_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "status": "open"
+  },
+  {
+    "company": "Zyg",
+    "title": "Product Data Science",
+    "location": "Tel Aviv-Yafo, Israel",
+    "apply_url": "https://boards.greenhouse.io/similarweb/jobs/8516916",
+    "source_vc": "Viola",
+    "score": 5,
+    "reasoning": "Missing job description text prevents full evaluation of scope and responsibilities.",
+    "flags": [
+      "missing-description"
+    ],
+    "scored_at": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "status": "open"
+  },
+  {
+    "company": "Zyg",
+    "title": "Data Team Lead",
+    "location": "",
+    "apply_url": "https://reasonlabs.com/career#ynesvabpz17or2f11jbv49ax&:~:text=Data%20Team%20Lead",
+    "source_vc": "Viola",
+    "score": 7,
+    "reasoning": "Data Team Lead title at a cybersecurity company matches key goals, though location is unspecified.",
+    "flags": [
+      "location-unclear",
+      "missing-description"
+    ],
+    "scored_at": "2026-12-28",
+    "first_seen": "2026-12-28",
     "status": "open"
   }
 ]
