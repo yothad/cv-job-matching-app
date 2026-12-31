@@ -527,8 +527,7 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-12-28"
+    "status": "open"
   },
   {
     "company": "Huskeys",
@@ -695,40 +694,6 @@
   },
   {
     "company": "Fetcherr",
-    "title": "Data Scientist - Deep Learning Forecasting",
-    "location": "Netanya, Israel",
-    "apply_url": "https://www.comeet.com/jobs/fetcherr/68.006/data-scientist---deep-learning-forecasting/DB.D6C",
-    "source_vc": null,
-    "score": 7,
-    "reasoning": "Deep learning and econometric forecasting role closely matching candidate's time-series and production modeling experience.",
-    "flags": [
-      "forecasting",
-      "production-ml"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-30"
-  },
-  {
-    "company": "Fetcherr",
-    "title": "Data Scientist - Deep Learning Forecasting",
-    "location": "Tel Aviv, Israel",
-    "apply_url": "https://www.comeet.com/jobs/fetcherr/68.006/data-scientist---deep-learning-forecasting/DB.D6C-9D.50A",
-    "source_vc": null,
-    "score": 7,
-    "reasoning": "Identical role to job 8 but located in Tel Aviv, matching the candidate's acceptable commute radius perfectly.",
-    "flags": [
-      "forecasting",
-      "tel-aviv"
-    ],
-    "scored_at": "2026-10-20",
-    "first_seen": "2026-10-20",
-    "status": "closed",
-    "closed_at": "2026-11-30"
-  },
-  {
-    "company": "Fetcherr",
     "title": "Director of Data Science",
     "location": "Netanya, Israel",
     "apply_url": "https://www.comeet.com/jobs/fetcherr/68.006/director-of-data-science/1B.27B",
@@ -803,7 +768,8 @@
     ],
     "scored_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-31"
   },
   {
     "company": "Novee Security",
@@ -978,7 +944,8 @@
     ],
     "scored_at": "2026-11-02",
     "first_seen": "2026-11-02",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-31"
   },
   {
     "company": "Aqua Security",
@@ -1153,22 +1120,6 @@
     "first_seen": "2026-11-23",
     "status": "closed",
     "closed_at": "2026-12-07"
-  },
-  {
-    "company": "Microsoft Israel",
-    "title": "Principal Applied Scientist - CTO Office",
-    "location": "Israel, Multiple Locations, Multiple Locations, Israel, Tel Aviv, Herzliya",
-    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557053117",
-    "source_vc": null,
-    "score": 8,
-    "reasoning": "Strong senior applied science role at Microsoft Security with deep production ML focus and relevant domain.",
-    "flags": [
-      "llm-not-security"
-    ],
-    "scored_at": "2026-11-26",
-    "first_seen": "2026-11-26",
-    "status": "closed",
-    "closed_at": "2026-11-30"
   },
   {
     "company": "Microsoft Israel",
@@ -1493,7 +1444,8 @@
     ],
     "scored_at": "2026-12-07",
     "first_seen": "2026-12-07",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-31"
   },
   {
     "company": "Perimeter81",
@@ -1735,7 +1687,8 @@
     ],
     "scored_at": "2026-12-28",
     "first_seen": "2026-12-28",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-31"
   },
   {
     "company": "Zyg",
@@ -1750,7 +1703,8 @@
     ],
     "scored_at": "2026-12-28",
     "first_seen": "2026-12-28",
-    "status": "open"
+    "status": "closed",
+    "closed_at": "2026-12-31"
   },
   {
     "company": "Zyg",
@@ -1766,6 +1720,109 @@
     ],
     "scored_at": "2026-12-28",
     "first_seen": "2026-12-28",
+    "status": "closed",
+    "closed_at": "2026-12-31"
+  },
+  {
+    "company": "Cato Networks",
+    "title": "Network & Security Researcher",
+    "location": "Tel Aviv District, Israel",
+    "apply_url": "https://www.catonetworks.com/careers/careers-post/5088182101?gh_jid=5088182101",
+    "source_vc": "Lightspeed Israel",
+    "score": 6,
+    "reasoning": "Strong networking and security data science role in Tel Aviv, though leaning towards network infrastructure over pure ML craft.",
+    "flags": [
+      "security-domain",
+      "location-ok",
+      "heavy-infra"
+    ],
+    "scored_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "status": "open"
+  },
+  {
+    "company": "Forter",
+    "title": "Decision Scientist",
+    "location": "Israel - Tel Aviv",
+    "apply_url": "https://job-boards.greenhouse.io/forter/jobs/9003503002",
+    "source_vc": "Bessemer",
+    "score": 9,
+    "reasoning": "Perfect fit as a Decision Scientist at an e-commerce fraud leader in Tel Aviv, matching adversarial ML and production ownership.",
+    "flags": [
+      "fraud-domain",
+      "location-ok",
+      "production-ml"
+    ],
+    "scored_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "status": "open"
+  },
+  {
+    "company": "Sett",
+    "title": "Engineering Team Lead",
+    "location": "Tel Aviv Office, Israel",
+    "apply_url": "https://www.comeet.com/jobs/sett/4A.00B/engineering-team-lead/4A.571",
+    "source_vc": "Greenfield Partners",
+    "score": 8,
+    "reasoning": "Engineering Team Lead role in Tel Aviv building AI/agentic production systems, matching leadership and technical requirements.",
+    "flags": [
+      "team-lead",
+      "location-ok",
+      "llm-not-security"
+    ],
+    "scored_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "status": "open"
+  },
+  {
+    "company": "Kaltura",
+    "title": "AI Engineering Team Leader",
+    "location": "Israel",
+    "apply_url": "https://www.comeet.com/jobs/kaltura/E2.00D/ai-engineering-team-leader/2A.778",
+    "source_vc": null,
+    "score": 7,
+    "reasoning": "AI Engineering Team Leader role in Israel focusing on backend systems and agentic orchestration, close to candidate background.",
+    "flags": [
+      "team-lead",
+      "location-ok",
+      "heavy-infra"
+    ],
+    "scored_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "status": "open"
+  },
+  {
+    "company": "Brandlight",
+    "title": "Senior Applied AI Engineer",
+    "location": "TLV Office, Israel",
+    "apply_url": "https://jobs.ashbyhq.com/brandlight/e831667e-aab3-4575-9092-3acf57bfbb3b/application",
+    "source_vc": null,
+    "score": 6,
+    "reasoning": "Senior Applied AI Engineer role in Tel Aviv combining classical ML and LLM apps, though AdTech domain is a weak fit.",
+    "flags": [
+      "location-ok",
+      "wrong-domain",
+      "production-ml"
+    ],
+    "scored_at": "2026-12-31",
+    "first_seen": "2026-12-31",
+    "status": "open"
+  },
+  {
+    "company": "Brandlight",
+    "title": "Senior NLP Data Scientist",
+    "location": "TLV Office, Israel",
+    "apply_url": "https://jobs.ashbyhq.com/brandlight/f407c5a3-9b3e-4da4-935f-06cf50182ef9/application",
+    "source_vc": null,
+    "score": 5,
+    "reasoning": "Senior NLP Data Scientist role in Tel Aviv with heavy focus on text and LLM research rather than production tabular/adversarial ML.",
+    "flags": [
+      "location-ok",
+      "wrong-domain",
+      "llm-not-security"
+    ],
+    "scored_at": "2026-12-31",
+    "first_seen": "2026-12-31",
     "status": "open"
   }
 ]

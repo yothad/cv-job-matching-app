@@ -1,18 +1,30 @@
 # Job Digest
 
-## 2026-12-28
+## 2026-12-31
 
-### **Zyg** - [Data Team Lead](https://reasonlabs.com/career#ynesvabpz17or2f11jbv49ax&:~:text=Data%20Team%20Lead)
-**Score:** 7/10 | **Location:**  | **Applied:** 0 | **First seen:** 2026-12-28
-**Reasoning:** Data Team Lead title at a cybersecurity company matches key goals, though location is unspecified. `location-unclear` `missing-description`
+### **Forter** - [Decision Scientist](https://job-boards.greenhouse.io/forter/jobs/9003503002)
+**Score:** 9/10 | **Location:** Israel - Tel Aviv | **Applied:** 0 | **First seen:** 2026-12-31
+**Reasoning:** Perfect fit as a Decision Scientist at an e-commerce fraud leader in Tel Aviv, matching adversarial ML and production ownership. `fraud-domain` `location-ok` `production-ml`
 
-### **Zyg** - [Data Scientist - Product Builder](https://www.comeet.com/jobs/guesty/10.000/data-scientist---product-builder/08.774)
-**Score:** 5/10 | **Location:** Israel | **Applied:** 0 | **First seen:** 2026-12-28
-**Reasoning:** Missing job description text prevents full evaluation of scope and technical requirements. `missing-description`
+### **Sett** - [Engineering Team Lead](https://www.comeet.com/jobs/sett/4A.00B/engineering-team-lead/4A.571)
+**Score:** 8/10 | **Location:** Tel Aviv Office, Israel | **Applied:** 0 | **First seen:** 2026-12-31
+**Reasoning:** Engineering Team Lead role in Tel Aviv building AI/agentic production systems, matching leadership and technical requirements. `team-lead` `location-ok` `llm-not-security`
 
-### **Zyg** - [Product Data Science](https://boards.greenhouse.io/similarweb/jobs/8516916)
-**Score:** 5/10 | **Location:** Tel Aviv-Yafo, Israel | **Applied:** 0 | **First seen:** 2026-12-28
-**Reasoning:** Missing job description text prevents full evaluation of scope and responsibilities. `missing-description`
+### **Kaltura** - [AI Engineering Team Leader](https://www.comeet.com/jobs/kaltura/E2.00D/ai-engineering-team-leader/2A.778)
+**Score:** 7/10 | **Location:** Israel | **Applied:** 0 | **First seen:** 2026-12-31
+**Reasoning:** AI Engineering Team Leader role in Israel focusing on backend systems and agentic orchestration, close to candidate background. `team-lead` `location-ok` `heavy-infra`
+
+### **Cato Networks** - [Network & Security Researcher](https://www.catonetworks.com/careers/careers-post/5088182101?gh_jid=5088182101)
+**Score:** 6/10 | **Location:** Tel Aviv District, Israel | **Applied:** 0 | **First seen:** 2026-12-31
+**Reasoning:** Strong networking and security data science role in Tel Aviv, though leaning towards network infrastructure over pure ML craft. `security-domain` `location-ok` `heavy-infra`
+
+### **Brandlight** - [Senior Applied AI Engineer](https://jobs.ashbyhq.com/brandlight/e831667e-aab3-4575-9092-3acf57bfbb3b/application)
+**Score:** 6/10 | **Location:** TLV Office, Israel | **Applied:** 0 | **First seen:** 2026-12-31
+**Reasoning:** Senior Applied AI Engineer role in Tel Aviv combining classical ML and LLM apps, though AdTech domain is a weak fit. `location-ok` `wrong-domain` `production-ml`
+
+### **Brandlight** - [Senior NLP Data Scientist](https://jobs.ashbyhq.com/brandlight/f407c5a3-9b3e-4da4-935f-06cf50182ef9/application)
+**Score:** 5/10 | **Location:** TLV Office, Israel | **Applied:** 0 | **First seen:** 2026-12-31
+**Reasoning:** Senior NLP Data Scientist role in Tel Aviv with heavy focus on text and LLM research rather than production tabular/adversarial ML. `location-ok` `wrong-domain` `llm-not-security`
 
 ## 2026-12-24
 
@@ -73,10 +85,6 @@
 ### **Cato Networks** - [Data Scientist](https://www.catonetworks.com/careers/careers-post/5059624101?gh_jid=5059624101)
 **Score:** 8/10 | **Location:** Tel Aviv District, Israel | **Applied:** 0 | **First seen:** 2026-12-07
 **Reasoning:** Strong domain alignment in cloud security and production ML at a top Tel Aviv company, though titled IC rather than Lead. `cyber-domain` `lead-path-implied`
-
-### **Perimeter81** - [AI Engineer – Next-Generation Cyber Security](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000164172809)
-**Score:** 7/10 | **Location:** Tel Aviv-Yafo, Tel Aviv District, Israel | **Applied:** 0 | **First seen:** 2026-12-07
-**Reasoning:** Applied AI position in cyber security at a target company in Tel Aviv matching candidate's core background, though posting text is missing. `no-job-description` `applied-ai-cyber`
 
 ### **Navina** - [Analytics Data Research Team Lead](https://www.comeet.com/jobs/navina/E6.00C/analytics-data-research-team-lead/C2.67E)
 **Score:** 6/10 | **Location:** IL, Israel | **Applied:** 0 | **First seen:** 2026-12-07
@@ -180,12 +188,6 @@
 **Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-11-09
 **Reasoning:** Strong cyber security domain context, but the role heavily emphasizes pure LLM safety research over core production ML. `llm-not-security`
 
-## 2026-11-02
-
-### **Forter** - [Decision Scientist](https://job-boards.greenhouse.io/forter/jobs/8909336002)
-**Score:** 8/10 | **Location:** Israel - Tel Aviv | **Applied:** 0 | **First seen:** 2026-11-02
-**Reasoning:** Strong domain match in fraud decisioning with production ML ownership in Tel Aviv, though titled as an IC role. `ic-role` `domain-match`
-
 ## 2026-10-29
 
 ### **SentinelOne** - [Staff Data Scientist](https://www.sentinelone.com/jobs/?gh_jid=8038775003)
@@ -261,10 +263,6 @@
 ### **Fetcherr** - [Director of Data Science](https://www.comeet.com/jobs/fetcherr/68.006/director-of-data-science/1B.27B-9D.50A)
 **Score:** 8/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Strong leadership role in pricing and ML infrastructure at Fetcherr, aligning well with production ML ownership and management goals. `lead-path-implied`
-
-### **Brandlight** - [Senior Applied AI Engineer](https://jobs.ashbyhq.com/brandlight/c57dc98c-3926-495c-a3e7-36520a5aa0b5/application)
-**Score:** 8/10 | **Location:** TLV Office, Israel | **Applied:** 0 | **First seen:** 2026-10-20
-**Reasoning:** Senior applied AI engineering role with broad ownership of production AI systems, matching technical stack and background. `title-laundering`
 
 ### **Vega** - [Data Scientist](https://www.comeet.com/jobs/vega/C9.009/data-scientist/0C.27B)
 **Score:** 7/10 | **Location:** On -Site, Israel | **Applied:** 0 | **First seen:** 2026-10-20
@@ -342,6 +340,10 @@
 **Score:** 5/10 | **Location:** Tel Aviv, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Linux security researcher role at Oligo Security in Tel Aviv involving detection algorithms, but leans heavily towards security research rather than DS. `wrong-domain`
 
+### **Sett** - [Lead Research Scientist](https://www.comeet.com/jobs/sett/4A.00B/lead-research-scientist/8C.271)
+**Score:** 5/10 | **Location:** Tel Aviv Office, Israel | **Applied:** 0 | **First seen:** 2026-10-20
+**Reasoning:** Research scientist role focusing heavily on deep learning and AI research rather than end-to-end production DS systems. `pure-research` `adtech-adjacent`
+
 ### **Qodo** - [Research Engineer](https://www.comeet.com/jobs/qodo/B8.00B/research-engineer/FD.669)
 **Score:** 5/10 | **Location:** Tel-Aviv, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Research engineer role focusing on LLM fine-tuning and prompting at Qodo, which leans more toward pure LLM tooling than production tabular ML. `llm-focused` `startup`
@@ -350,7 +352,31 @@
 **Score:** 5/10 | **Location:** Netanya, Israel | **Applied:** 0 | **First seen:** 2026-10-20
 **Reasoning:** Director-level infrastructure and MLOps management role requiring extensive direct engineering management experience beyond current scope. `management-gap` `director-title`
 
-## Recently closed (33)
+## Recently closed (35)
+
+### **Brandlight** - [~~Senior Applied AI Engineer~~](https://jobs.ashbyhq.com/brandlight/c57dc98c-3926-495c-a3e7-36520a5aa0b5/application) (closed 2026-12-31)
+**Score:** 8/10 | **Location:** TLV Office, Israel
+**Reasoning:** Senior applied AI engineering role with broad ownership of production AI systems, matching technical stack and background. `title-laundering`
+
+### **Forter** - [~~Decision Scientist~~](https://job-boards.greenhouse.io/forter/jobs/8909336002) (closed 2026-12-31)
+**Score:** 8/10 | **Location:** Israel - Tel Aviv
+**Reasoning:** Strong domain match in fraud decisioning with production ML ownership in Tel Aviv, though titled as an IC role. `ic-role` `domain-match`
+
+### **Perimeter81** - [~~AI Engineer – Next-Generation Cyber Security~~](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000164172809) (closed 2026-12-31)
+**Score:** 7/10 | **Location:** Tel Aviv-Yafo, Tel Aviv District, Israel
+**Reasoning:** Applied AI position in cyber security at a target company in Tel Aviv matching candidate's core background, though posting text is missing. `no-job-description` `applied-ai-cyber`
+
+### **Zyg** - [~~Data Team Lead~~](https://reasonlabs.com/career#ynesvabpz17or2f11jbv49ax&:~:text=Data%20Team%20Lead) (closed 2026-12-31)
+**Score:** 7/10 | **Location:** 
+**Reasoning:** Data Team Lead title at a cybersecurity company matches key goals, though location is unspecified. `location-unclear` `missing-description`
+
+### **Zyg** - [~~Data Scientist - Product Builder~~](https://www.comeet.com/jobs/guesty/10.000/data-scientist---product-builder/08.774) (closed 2026-12-31)
+**Score:** 5/10 | **Location:** Israel
+**Reasoning:** Missing job description text prevents full evaluation of scope and technical requirements. `missing-description`
+
+### **Zyg** - [~~Product Data Science~~](https://boards.greenhouse.io/similarweb/jobs/8516916) (closed 2026-12-31)
+**Score:** 5/10 | **Location:** Tel Aviv-Yafo, Israel
+**Reasoning:** Missing job description text prevents full evaluation of scope and responsibilities. `missing-description`
 
 ### **Kiva Systems (Amazon Robotics since 2012)** - [~~Applied Scientist, Personalization, Personalization~~](https://www.amazon.jobs/en/jobs/10472250/applied-scientist-personalization-personalization) (closed 2026-12-28)
 **Score:** 8/10 | **Location:** Tel Aviv-Yafo, Tel Aviv, ISR
@@ -367,10 +393,6 @@
 ### **Claroty** - [~~AI Engineer~~](https://www.comeet.com/jobs/Claroty/F2.004/ai-engineer/2E.57C) (closed 2026-12-28)
 **Score:** 6/10 | **Location:** Israel
 **Reasoning:** Applied AI and agentic security workflows at a cyber company in Israel, matching background well although focused heavily on LLM/agent frameworks. `cyber-security` `llm-agents`
-
-### **Sett** - [~~Lead Research Scientist~~](https://www.comeet.com/jobs/sett/4A.00B/lead-research-scientist/8C.271) (closed 2026-12-28)
-**Score:** 5/10 | **Location:** Tel Aviv Office, Israel
-**Reasoning:** Research scientist role focusing heavily on deep learning and AI research rather than end-to-end production DS systems. `pure-research` `adtech-adjacent`
 
 ### **Backslash Security** - [~~Applied Data Science~~](https://www.comeet.com/jobs/backslash/98.004/applied-data-science/82.E61) (closed 2026-12-24)
 **Score:** 9/10 | **Location:** Tel Aviv-Yafo, Israel
@@ -452,24 +474,4 @@
 **Score:** 5/10 | **Location:** Israel
 **Reasoning:** Production AI role, but centered heavily on LLM RAG orchestration infrastructure rather than core production ML. `location-unclear` `llm-not-security`
 
-### **Sensi.ai** - [~~Senior Data Scientist~~](https://www.comeet.com/jobs/sensi/E7.00F/senior-data-scientist/26.47D) (closed 2026-12-10)
-**Score:** 5/10 | **Location:** Tel Aviv, Israel
-**Reasoning:** While it is a Senior DS role located in Tel Aviv, the focus is almost exclusively on RAG, prompt engineering, and LLM evaluations. `pure-llm-rag`
-
-### **Nagomi Security** - [~~Security Research Manager~~](https://www.comeet.com/jobs/NagomiSecurity/89.00B/security-research-manager/1F.27F) (closed 2026-12-07)
-**Score:** 5/10 | **Location:** Tel Aviv, Israel
-**Reasoning:** Right domain and leadership level, but it is focused on security research management rather than production data science or ML development. `management-gap` `cyber-domain`
-
-### **Ironscales** - [~~Data Scientist~~](https://www.comeet.com/jobs/ironscales/1A.007/data-scientist/BC.D6D) (closed 2026-12-04)
-**Score:** 8/10 | **Location:** Tel Aviv, Israel
-**Reasoning:** Production-oriented Data Scientist role at an established cyber security company in Tel Aviv focusing on threat detection and anomaly detection. `cyber-security` `production-ml`
-
-### **Intuit Israel** - [~~Staff AI scientist, Foresight~~](https://jobs.intuit.com/job/petah-tikva/staff-ai-scientist-foresight/27595/101021658944) (closed 2026-12-04)
-**Score:** 6/10 | **Location:** Petach Tikva, Israel
-**Reasoning:** Staff AI scientist role at a major established company in Israel, though senior scope and lack of full description require caution. `large-established-company` `senior-ic`
-
-### **Mitiga** - [~~Principal Cloud Security Researcher~~](https://www.comeet.com/jobs/mitiga/26.00B/principal-cloud-security-researcher/45.768) (closed 2026-12-04)
-**Score:** 5/10 | **Location:** Tel Aviv, Israel
-**Reasoning:** Principal cloud security researcher role; high domain relevance in cyber threat detection but purely an IC security research position rather than data science. `cyber-security` `ic-role`
-
-*(+3 older closed hidden)*
+*(+5 older closed hidden)*
